@@ -27,4 +27,4 @@ SARS-CoV-2 HaploGraph: visualization of SARS-CoV-2 haplotypes spread in Japan. J
 
 ## Acknowledgement
 
-We gratefully acknowledge all data contributors: scientists and medical staff, their originating laboratories responsible for obtaining the specimens, and their submitting laboratories for generating the genetic sequence and metadata and sharing via the GISAID Initiative: [[doi.org/10.55876/gis8.221004wz]]
+We gratefully acknowledge all data contributors: scientists and medical staff, their originating laboratories responsible for obtaining the specimens, and their submitting laboratories for generating the genetic sequence and metadata and sharing via the GISAID Initiative: [[http://doi.org/10.55876/gis8.221004wz|doi.org/10.55876/gis8.221004wz]]

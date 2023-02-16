@@ -21,9 +21,10 @@ GISAID EpiCoV data downloaded as of June 4, 2022 was used. Japan-related SARS-Co
 Please see the following paper for the details of this website:
 
 (Preprint) 
+So Nakagawa, Toshiaki Katayama, Lihua Jin, Jiaqi Wu, Kirill Kryukov, Rise Oyachi, Junko S Takeuchi, Takatomo Fujisawa, Satomi Asano, Momoka Komatsu, Jun-ichi Onami, Takashi Abe, Masanori Arita.
+SARS-CoV-2 HaploGraph: visualization of SARS-CoV-2 haplotypes spread in Japan. Jxiv.
 
 
 ## Acknowledgement
 
-...
-
+We gratefully acknowledge all data contributors: scientists and medical staff, their originating laboratories responsible for obtaining the specimens, and their submitting laboratories for generating the genetic sequence and metadata and sharing via the GISAID Initiative: [[doi.org/10.55876/gis8.221004wz]]

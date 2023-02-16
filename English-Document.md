@@ -14,15 +14,14 @@ The X-axis or Y-axis indicates the sampling date or prefecture. In each prefectu
 
 ## Data Download
 
-...
+GISAID EpiCoV data downloaded as of June 4, 2022 was used. Japan-related SARS-CoV-2 genomes were extracted based on the annotation in the metadata files. 
 
 ## Reference
 
-...
+Please see the following paper for the details of this website:
 
-## Authors
+(Preprint) 
 
-...
 
 ## Acknowledgement
 

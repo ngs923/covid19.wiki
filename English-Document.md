@@ -5,6 +5,8 @@
 SARS-CoV-2 HaploGraph visualizes the emergence timing and geographical transmission of the SARS-CoV-2 haplotypes from the 2nd to 5th epidemic waves in Japan using genome data obtained from GISAID as of June 4, 2022. For each epidemic wave, one ancestral haplotype was determined, and evolutionary dynamics of SARS-CoV-2 haplotypes were shown for each prefecture in Japan by tracking nucleotide substitutions, insertions, and deletions.
 
 ## Usage
+<img width="960" alt="Fig1" src="https://user-images.githubusercontent.com/35960727/219287382-1e1f34a5-63a2-4309-a947-a574d8226bff.png">
+
 
 In the SARS-CoV-2 HaploGraph webpage, from the "Change dataset" on the top menu bar, the dataset for an epidemic wave can be selected. Two datasets are available for each wave: “All” and “50%”. Note that "All" is only available for the GitHub version. “All” contains all haplotypes, and “50%” includes all haplotypes up to the smallest frequency haplotype whose sum exceeds 50% when all frequencies are ordered from highest to lowest. Then, the “Select haplotype(s)”, one or more haplotype(s) can be selected. 
 

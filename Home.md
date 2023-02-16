@@ -1,5 +1,5 @@
 # SARS-CoV-2 HaploGraph
 
-English-Document
+[[English-Document]]
 
-Japanese-Document
+[[Japanese-Document]]

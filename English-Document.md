@@ -4,6 +4,16 @@
 
 SARS-CoV-2 HaploGraph visualizes the emergence timing and geographical transmission of the SARS-CoV-2 haplotypes from the 2nd to 5th epidemic waves in Japan using genome data obtained from GISAID as of June 4, 2022. For each epidemic wave, one ancestral haplotype was determined, and evolutionary dynamics of SARS-CoV-2 haplotypes were shown for each prefecture in Japan by tracking nucleotide substitutions, insertions, and deletions.
 
+## Data used
+
+GISAID EpiCoV data downloaded as of June 4, 2022 was used. Japan-related SARS-CoV-2 genomes were extracted based on the annotation in the metadata files. The GISAID IDs used in SARS-CoV-2 HaploGraph was summarized in [[doi.org/10.55876/gis8.221004wz|http://doi.org/10.55876/gis8.221004wz]].
+
+The start and end dates of each epidemic wave followed  [[the records of the Ministry of Health, Labour and Welfare (MHLW) of Japan|https://www.mhlw.go.jp/content/10900000/000931584.pdf]].
+* 2nd: 2020-06-14 to 2020-10-09
+* 3rd: 2020-10-10 to 2021-02-28
+* 4th: 2021-03-01 to 2021-06-20
+* 5th: 2021-06-21 to 2021-12-16
+
 ## Haplotype
 
 We obtained the variations for each SARS-CoV-2 genome stored in GISAID by aligning the genome sequences to the reference genome Wuhan-Hu-1 (GenBank ID: NC_045512) using MAFFT version 7.490 with default options (Katoh et al., 2019). Based on the pairwise alignment, mutations on different nucleotide sites were identified as substitution, insertion, or deletion. We then obtained the haplotype of each genome sequence by classifying the single nucleotide variants (SNVs) contained in the genome. Note that continuous indels are treated as one SNV in this study because they could be caused by a single mutation.
@@ -25,9 +35,6 @@ The 6 boxes under the genome bar describe: 1) “Haplotype”, the wave and hapl
 
 These particulars change when a different prefecture within its “Duration” period is touched by the cursor. When the "Trace" option is on, the earliest entries of different prefectures would be connected by line in time order. However, it doesn't mean that those earliest entries were related during the spread of the haplotype. When the “Lineage” option is on, the entries of ancestral haplotypes of the selected haplotype would appear and be connected with dashed lines. In this figure, the earliest or latest entry of the haplotype “1” is surrounded by a square or a circle of the same color as the haplotype. Note that this is not by the function of the viewer. The colors for displaying the selected haplotypes are adopted randomly by the viewer.
 
-## Data used
-
-GISAID EpiCoV data downloaded as of June 4, 2022 was used. Japan-related SARS-CoV-2 genomes were extracted based on the annotation in the metadata files. 
 
 ## Limitation and notes
 

@@ -38,21 +38,22 @@ These particulars change when a different prefecture within its “Duration” p
 
 ## Limitation and notes
 
-1) not all genomes of the SARS-CoV-2 that spread in Japan were sampled, sequenced, and stored in GISAID
+1) Not all genomes of the SARS-CoV-2 that spread in Japan were sampled, sequenced, and stored in GISAID
 
-the sampling of SARS-CoV-2 genomes could also be biased depending on the area and dates. Therefore, when and where a variant was detected for the first time is not necessarily the location and date of the first emergence of the variant. On the other hand, the number of COVID-19 patients and the number of sequenced SARS-CoV-2 genomes were well correlated for the periods of the 1st to the 5th waves in Japan (Pearson’s correlation coefficient, r = 0.962, P-value < 0.001). This observation suggests that haplotypes visualized by “HaploGraph” could roughly represent the transmission of SARS-CoV-2 in Japan, although more than 90% of SARS-CoV-2 genomes sampled from COVID-19 patients were not sequenced. 
-
-
-2) we used the GISAID database, which restricts users from providing detailed information on nucleotide substitutions which are derived from the database
-
-According to the GISAID term of use, the data stored in the GISAID should not be displayed or accessed through a separate portal or a network of institutions (https://www.gisaid.org/registration/terms-of-use/; Arita 2021). This policy makes it difficult to provide details on the mutations of the SARS-CoV-2 variants on our SARS-CoV-2 HaploGraph browser.
+The sampling of SARS-CoV-2 genomes could also be biased depending on the area and dates. Therefore, when and where a variant was detected for the first time is not necessarily the location and date of the first emergence of the variant. On the other hand, the number of COVID-19 patients and the number of sequenced SARS-CoV-2 genomes were well correlated for the periods of the 1st to the 5th waves in Japan (Pearson’s correlation coefficient, r = 0.962, P-value < 0.001). This observation suggests that haplotypes visualized by SARS-CoV-2 HaploGraph could roughly represent the transmission of SARS-CoV-2 in Japan, although more than 90% of SARS-CoV-2 genomes sampled from COVID-19 patients were not sequenced. 
 
 
-3) quality of genomes could differ depending on the sequencing laboratories
+2) The GISAID database restricts users from providing detailed information on nucleotide substitutions which are derived from the database
 
-In this study, we used the “complete genomes” —genomes without any undetermined and mixed nucleotides— for the identification of all SNVs in each genome. Nonetheless, the sequencing quality of Japan on SARS-CoV-2 genomes is considerably high compared to that of the overseas. For instance, the proportion of the sequences that contain 0 or 10 undefined nucleotides reached 89.4% or 91.1% in the entries sequenced in Japan, while it was 36.0% or 48.0% in the entries sequenced in other countries. This was one important factor that made this study possible with reliable results. 
+According to the GISAID term of use, the data stored in the GISAID should not be displayed or accessed through a separate portal or a network of institutions (https://www.gisaid.org/registration/terms-of-use/; Arita 2021). This policy makes it difficult to provide details on the mutations of the SARS-CoV-2 variants on the SARS-CoV-2 HaploGraph browser.
 
-4) recombination of variants were not considered. 
+
+3) Quality of genomes could differ depending on the sequencing laboratories
+
+For the viewer, we used the “complete genomes” —genomes without any undetermined and mixed nucleotides— for the identification of all variants in each genome. Nonetheless, the sequencing quality of Japan on SARS-CoV-2 genomes is considerably high compared to that of the overseas. For instance, the proportion of the sequences that contain 0 or 10 undefined nucleotides reached 89.4% or 91.1% in the entries sequenced in Japan, while it was 36.0% or 48.0% in the entries sequenced in other countries. This was one important factor that made this study possible with reliable results. 
+
+
+4) Recombination of variants were not considered. 
 
 Some variants may emerge though recombination events. It is difficult to distinguish whether mutation(s) emerged by recombination or parallel evolution when the number of mutations is limited. Indeed, many recombination events are reported for the SARS-CoV-2 genomes, particularly for the Omicron variants (Ou et al., 2022). Since various nucleotide substitutions accumulated in the genomes of Omicron variants, recombination of Omicron variants could be easily detected. Before the Omicron strain arose, one of the few examples of recombinant strains reported was the XC variant, a recombination of the Delta and Alpha mutants detected in Japan (Sekizuka et al., 2022). The lack of consideration of recombination is one of the limitations of this study.
 
@@ -70,4 +71,4 @@ SARS-CoV-2 HaploGraph: visualization of SARS-CoV-2 haplotypes spread in Japan. J
 
 We gratefully acknowledge all data contributors: scientists and medical staff, their originating laboratories responsible for obtaining the specimens, and their submitting laboratories for generating the genetic sequence and metadata and sharing via the GISAID Initiative: [[doi.org/10.55876/gis8.221004wz|http://doi.org/10.55876/gis8.221004wz]]
 
-This work was supported by the JST CREST JPMJCR20H6 and JPMJCR20H1 and by AMED JP20he0622043 and JP20fk0108536.
+This work was supported by the JST CREST JPMJCR20H6 and JPMJCR20H1, by AMED JP20he0622043 and JP20fk0108536, and by ROIS (Research Organization of Information and Systems).

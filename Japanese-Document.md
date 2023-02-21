@@ -6,7 +6,7 @@ SARS-CoV-2 HaploGraphは、2022年6月4日時点でGISAIDから取得した新�
 
 2022年6月4日時点の[[GISAID EpiCoVデータ|https://gisaid.org]]を使用した。GISAIDのメタデータファイルのアノテーションに基づいて日本国内で流行したウイルスを検出した。SARS-CoV-2 HaploGraphで使用したGISAID IDは[[doi.org/10.55876/gis8.221004wz|https://doi.org/10.55876/gis8.221004wz]]にまとめた。
 
-各流行波の開始日、終了日は厚生労働省の記録に従った。
+各流行波の開始日、終了日は[[厚生労働省の資料|https://www.mhlw.go.jp/content/10900000/000931584.pdf]]に従った。
 * 2nd: 2020-06-14 to 2020-10-09
 * 3rd: 2020-10-10 to 2021-02-28
 * 4th: 2021-03-01 to 2021-06-20

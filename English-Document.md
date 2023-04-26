@@ -14,6 +14,16 @@ The start and end dates of each epidemic wave followed  [[the records of the Min
 * 4th: 2021-03-01 to 2021-06-20
 * 5th: 2021-06-21 to 2021-12-16
 
+The statistical data compiled for each haplotype is in the TSV (Tab Separated Values) file in covid19/docs/data/. Each column indicates the following information.
+
+* Column 1: haplotype (see help for naming details)
+* Column 2: first, the first date of the sampling of the haplotype
+* Column 3: last, the last date of the sampling of the haplotype
+* Column 4: duration, difference between first and last sampled date
+* Column 5: total, total number of genomes in a given haplotype
+* Column 6: prefecture, Prefecture for the information
+
+
 ## Haplotype
 
 We obtained the variations for each SARS-CoV-2 genome stored in GISAID by aligning the genome sequences to the reference genome Wuhan-Hu-1 (GenBank ID: NC_045512) using MAFFT version 7.490 with default options (Katoh et al., 2019). Based on the pairwise alignment, mutations on different nucleotide sites were identified as substitution, insertion, or deletion. We then obtained the haplotype of each genome sequence by classifying the single nucleotide variants (SNVs) contained in the genome. Note that continuous indels are treated as one SNV in this study because they could be caused by a single mutation.

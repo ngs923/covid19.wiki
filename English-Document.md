@@ -74,11 +74,11 @@ Please see the following paper for the details of this website:
 
 (Preprint) 
 So Nakagawa, Toshiaki Katayama, Lihua Jin, Jiaqi Wu, Kirill Kryukov, Rise Oyachi, Junko S Takeuchi, Takatomo Fujisawa, Satomi Asano, Momoka Komatsu, Jun-ichi Onami, Takashi Abe, Masanori Arita.
-SARS-CoV-2 HaploGraph: visualization of SARS-CoV-2 haplotypes spread in Japan. Jxiv.
+SARS-CoV-2 HaploGraph: visualization of SARS-CoV-2 haplotypes spread in Japan. Jxiv. 2023 DOI: [[10.51094/jxiv.338 |https://doi.org/10.51094/jxiv.338]]
 
 
 ## Acknowledgement
 
-We gratefully acknowledge all data contributors: scientists and medical staff, their originating laboratories responsible for obtaining the specimens, and their submitting laboratories for generating the genetic sequence and metadata and sharing via the GISAID Initiative: [[doi.org/10.55876/gis8.221004wz|http://doi.org/10.55876/gis8.221004wz]]
+We gratefully acknowledge all data contributors: scientists and medical staff, their originating laboratories responsible for obtaining the specimens, and their submitting laboratories for generating the genetic sequence and metadata and sharing via the GISAID Initiative: [[10.55876/gis8.221004wz|http://doi.org/10.55876/gis8.221004wz]]
 
 This work was supported by the JST CREST JPMJCR20H6 and JPMJCR20H1, by AMED JP20he0622043 and JP20fk0108536, and by ROIS (Research Organization of Information and Systems).

@@ -32,6 +32,9 @@ GISAIDに保存されている各SARS-CoV-2ゲノムについて、[[MAFFT|https
   * 2つの中間状態の両方が見つからなかった場合、ハプロタイプは、その系統の参照ハプロタイプと比較してSNVの数に応じたアルファベット順の文字で始まることになる。例えば、ハプロタイプ "c.1 "は、参照ハプロタイプと比較して3つのSNVを有し、その祖先は参照ハプロタイプから1または2つのSNVで追跡することが不可能であった場合である。
 
 
+![halotype_naming_system](https://github.com/ngs923/covid19/assets/35960727/ee9956b5-1d9f-462c-b4eb-cc90c23163d5)
+
+
 ## 使い方
 <img width="960" alt="Fig1" src="https://user-images.githubusercontent.com/35960727/220569054-c9a940a4-a0da-4c5d-aaa4-2588762a2555.png">
 
